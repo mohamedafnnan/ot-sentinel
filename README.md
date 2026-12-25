@@ -14,6 +14,13 @@ OT-Sentinel/
     └── OT_MONITOR_01/OT_MONITOR_01.ino              # Monitor node firmware
 ```
 
+## Setup & Usage
+
+1. Open the Arduino IDE (or PlatformIO) and install the required board package and sensor libraries referenced in each sketch.
+2. Flash **`firmware/OT_SENSOR_01/OT_SENSOR_01.ino`** to the sensor node.
+3. Flash **`firmware/OT_MONITOR_01/OT_MONITOR_01.ino`** to the monitor node.
+4. Power both nodes and monitor serial output to verify readings and status.
+
 ## Documentation
 
 - **Final Report (PDF):** [`docs/DHT11_OT_Sentinel_Final_Report_8_Pages.pdf`](docs/DHT11_OT_Sentinel_Final_Report_8_Pages.pdf)
